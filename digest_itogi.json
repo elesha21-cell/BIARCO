@@ -129123,7 +129123,7 @@
       "новая энергетика"
     ],
     "heading": "Telegram: Join Group Chat",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 18868,
