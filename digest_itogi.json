@@ -44907,7 +44907,7 @@
     "tags": [],
     "name": [],
     "heading": "From Data to Decisions: Storytelling, BRM and Turning Information into Action - BRM Institute",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 11845,
@@ -129123,7 +129123,7 @@
       "новая энергетика"
     ],
     "heading": "Telegram: Join Group Chat",
-    "summary": "Не удалось извлечь текст для саммаризации"
+    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
     "id": 18868,
