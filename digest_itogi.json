@@ -633,7 +633,7 @@
       "процессор"
     ],
     "heading": "TSMC спихивает на «дочку» производство древних чипов и плотно берется за сверхприбыльные передовые техпроцессы - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8077,
@@ -649,8 +649,8 @@
       "облачные технологии RU",
       "бизнес ИТ компаний"
     ],
-    "heading": "Рынок облачных сервисов в России вырос за год на треть - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8079,
@@ -884,7 +884,7 @@
       "VideoHosting"
     ],
     "heading": "Youtube",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8099,
@@ -1763,8 +1763,8 @@
       "SocialMedia",
       "ИИ агенты"
     ],
-    "heading": "Владелец Facebook* запатентовал ИИ, который будет вести ваши соцсети, когда вы умрете - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8175,
@@ -1780,8 +1780,8 @@
       "бизнес ИТ компаний",
       "цифровое государство"
     ],
-    "heading": "В Европе погромы американских ИТ. В филиале Amazon прошли обыски. Изъяты ПК и жесткие диски - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8177,
@@ -2690,8 +2690,8 @@
       "процессор",
       "ИТ инфраструктура"
     ],
-    "heading": "«Байкал Электроникс» за год поставит в Россию миллион своих новых чипов - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8251,
@@ -2818,7 +2818,7 @@
       "Standards",
       "виртуальная реальность"
     ],
-    "heading": "В России впервые появятся ГОСТы для виртуальной и дополненной реальностей - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -3044,7 +3044,7 @@
       "гаджеты"
     ],
     "heading": "Новые смартфоны на Android продаются сразу со встроенными вирусами. Заражены десятки тысяч устройств. Крупную партию завезли в Россию - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8285,
@@ -3881,8 +3881,8 @@
     "name": [
       "Secure"
     ],
-    "heading": "Хакеры сорвались с цепи. На Россию обрушились сотни тысяч DDoS-атак длительностью в месяцы, и их число растет - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8347,
@@ -3960,7 +3960,7 @@
       "ОС",
       "искусственный интеллект"
     ],
-    "heading": "Дистрибутив Linux Gentoo сбежал с GitHub, чтобы быть подальше от ИИ - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -4214,7 +4214,7 @@
       "цифровое государство"
     ],
     "heading": "Бизнес просит узаконить обмен обезличенными данными для обучения ИИ - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8376,
@@ -4503,8 +4503,8 @@
       "ИТ инфраструктура",
       "управление услугами информационных технологий"
     ],
-    "heading": "Даже с россиянами не было так жестко. Гигантские производители ПК закрыли гигантской европейской стране сайты с драйверами - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8401,
@@ -4709,7 +4709,7 @@
       "ОС"
     ],
     "heading": "ИИ залез в Linux и за секунду исправил мерзкий баг ядра, по пути сломав виртуальный диск - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8412,
@@ -4876,7 +4876,7 @@
       "менеджмент",
       "управление человеческим капиталом"
     ],
-    "heading": "ИТ-гигант заставляет руководителей использовать ИИ, угрожая оставить без продвижения - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -4901,7 +4901,7 @@
       "разработка кода",
       "риск"
     ],
-    "heading": "ИИ в облаке Amazon удалил почти весь код, чтобы переписать его с нуля - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -5070,7 +5070,7 @@
       "разработка кода",
       "отрасль: Телеком"
     ],
-    "heading": "Сотовый оператор T2 покупает ИИ, умеющий программировать на Java, C/C++, Python, Go и Rust - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -5951,8 +5951,8 @@
     "name": [
       "бизнес ИИ компаний"
     ],
-    "heading": "ИИ-лаборатории уже превратились в ИИ-фабрики - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8512,
@@ -6006,8 +6006,8 @@
       "бизнес компаний",
       "цифровое общество"
     ],
-    "heading": "Российский бизнес хочет получить доступ к данным о гражданах в базах данных МВД - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8517,
@@ -6460,7 +6460,7 @@
       "Security"
     ],
     "heading": "Скоростное исследование стоимостью $600 выявило больше 100 «дыр» в ядре Windows - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8562,
@@ -7347,7 +7347,7 @@
       "бизнес ИТ компаний"
     ],
     "heading": "Глава стратегически важного бизнеса Intel сбежал к конкуренту, не проработав в должности и двух лет - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8643,
@@ -8761,7 +8761,7 @@
       "Autonomization"
     ],
     "heading": "Заводы TSMC в Европе и в Японии убыточны. Площадка в США вышла на прибыль, но самые выгодные - китайские - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8752,
@@ -8779,8 +8779,8 @@
       "Amazon",
       "цифровое государство"
     ],
-    "heading": "Дата-центр Amazon в ОАЭ поражен ракетой, сервисы работают с перебоями - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8754,
@@ -8873,8 +8873,8 @@
     "name": [
       "Robots"
     ],
-    "heading": "В России создали робота-тунца, который плавает и ориентируется в пространстве как живая рыба - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8763,
@@ -9301,8 +9301,8 @@
       "искусственный интеллект",
       "новые технологии"
     ],
-    "heading": "Nvidia вложит $4 миллиарда в новейшие фотонные технологии - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8799,
@@ -9316,8 +9316,8 @@
     "name": [
       "офисные продукты"
     ],
-    "heading": "Знаменитый российский «убийца» Microsoft Office стал бесплатным навсегда - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8801,
@@ -9450,8 +9450,8 @@
       "интернет",
       "Space"
     ],
-    "heading": "SpaceX пообещал запустить Starlink для смартфонов со скоростью до 150 МБ в секунду - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8812,
@@ -9582,8 +9582,8 @@
     "name": [
       "VDI"
     ],
-    "heading": "Разработчики российского «убийцы» Citrix Workspace пишут собственный протокол доступа к виртуальным рабочим местам - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8825,
@@ -9716,8 +9716,8 @@
       "бизнес ИТ компаний",
       "управление человеческим капиталом"
     ],
-    "heading": "Intel избавилась от руководителя, который хотел ее расчленить и превратить во «вторую AMD» - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8835,
@@ -10026,7 +10026,7 @@
       "управление человеческим капиталом"
     ],
     "heading": "ИТ в ОАЭ переходит на удаленку. Для ценных работников пытаются организовать эвакуацию - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8860,
@@ -10042,7 +10042,7 @@
       "ОС",
       "Microsoft"
     ],
-    "heading": "Пора переходить на Linux. Готовится новая Windows 12 с вездесущими платными подписками. Старые ПК ее не потянут - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -10478,8 +10478,8 @@
       "SocialMedia",
       "цифровое государство"
     ],
-    "heading": "Замедленный Telegram внезапно стал самым популярным мессенджером в России. Опрос - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8897,
@@ -10496,7 +10496,7 @@
       "процессор"
     ],
     "heading": "Америка закрывается от Китая. В США запрещают госзакупки чипов микроэлектронных гигантов SMIC, CXMT и YMTC - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8898,
@@ -10542,7 +10542,7 @@
       "офисные продукты",
       "Security"
     ],
-    "heading": "Microsoft отравляет жизнь всему миру. Outlook массово блокирует письма из-за тупых и никому не нужных ограничений - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -10655,8 +10655,8 @@
       "банки",
       "Service"
     ],
-    "heading": "ИИ в клиентском сервисе банков не оправдал надежд - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 8909,
@@ -11499,7 +11499,7 @@
       "DataProcesCenter",
       "Oracle"
     ],
-    "heading": "Oracle выставит на улицу тысячи сотрудников. Сэкономленные на зарплате деньги пойдут на строительство дата-центров - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -13781,7 +13781,7 @@
     "name": [
       "ОС"
     ],
-    "heading": "Выкуплена и воскрешена операционная система DR-DOS, легендарная «убийца» MS-DOS - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -13864,8 +13864,8 @@
       "IndustryElectronicEngin",
       "бизнес ИТ компаний"
     ],
-    "heading": "По мировым ИТ нанесен подлый удар. Редчайшее вещество для производства микросхем подорожало почти вдвое - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9153,
@@ -14300,7 +14300,7 @@
       "здоровье"
     ],
     "heading": "В здравоохранении скоро появится цифровая экосистема медицинских сервисов - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9194,
@@ -15410,7 +15410,7 @@
       "бизнес-бизнес системы (business-to-business)"
     ],
     "heading": "Дашбордами уже никого не удивишь — бизнесу нужны прогнозы и рекомендации - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9282,
@@ -16700,7 +16700,7 @@
       "Security"
     ],
     "heading": "Злоумышленников щелкнули по носу. Заработал новый сервис защиты россиян от криминальных входящих переводов - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9382,
@@ -16773,8 +16773,8 @@
       "искусственный интеллект",
       "управление человеческим капиталом"
     ],
-    "heading": "Американские ИТ-компании уволили более 33 тысяч человек за первые два месяца 2026 года, людей заменяет ИИ - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9388,
@@ -17742,8 +17742,8 @@
       "бизнес компаний",
       "управление человеческим капиталом"
     ],
-    "heading": "Консалтинговый гигант заявил о массовом увольнении сотрудников, не верящих в ИИ - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9478,
@@ -17763,8 +17763,8 @@
       "бизнес компаний",
       "управление человеческим капиталом"
     ],
-    "heading": "Консалтинговый гигант заявил о массовом увольнении сотрудников, не верящих в ИИ - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9480,
@@ -18725,8 +18725,8 @@
     "name": [
       "ИИ для пользователя"
     ],
-    "heading": "Самые полезные ИИ-сервисы для продуктивной работы: выбор ZOOM. Cтатьи, тесты, обзоры",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9555,
@@ -19694,8 +19694,8 @@
       "цифровое образование",
       "цифровое государство"
     ],
-    "heading": "Совфед готовит введение «санитарных правил» для ИИ в образовании - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9631,
@@ -19840,8 +19840,8 @@
       "ИТ инфраструктура",
       "бизнес софт предприятия"
     ],
-    "heading": "Принадлежащий «Газпрому» ИТ-интегратор потратит 200 миллионов на флагманское российское ПО - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9642,
@@ -22191,7 +22191,7 @@
       "Security"
     ],
     "heading": "«Цифра» дала сбой. Гигантский порт перешел на бумажный документооборот из-за атаки хакеров - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 9835,
@@ -22373,7 +22373,7 @@
       "EMail",
       "цифровое государство"
     ],
-    "heading": "Власти введут в России платную электронную почту. Закон почти готов - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -22655,7 +22655,7 @@
       "Service",
       "Security"
     ],
-    "heading": "Google теперь будет сканировать все файлы пользователей в облаке, а поврежденные троянами восстанавливать - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -23092,7 +23092,7 @@
       "искусственный интеллект",
       "управление человеческим капиталом"
     ],
-    "heading": "Мировой ИТ-гигант выставит на улицу 30 тысяч сотрудников, прикрываясь нейросетями - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -25074,7 +25074,7 @@
     "name": [
       "чип памяти"
     ],
-    "heading": "Создан накопитель нового типа на основе ДНК. Он хранит больше данных, чем флешка и расходует в 100 раз меньше энергии - CNews",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -25885,7 +25885,7 @@
     ],
     "text": "https://www-cdn.anthropic.com/53566bf5440a10affd749724787c8913a2ae0841.pdf",
     "heading": "",
-    "summary": "Ошибка при генерации саммари: 429 Client Error: Too Many Requests for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Ошибка при генерации саммари: ('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
     "id": 10174,
@@ -26563,7 +26563,7 @@
     "name": [
       "геоинформационная система"
     ],
-    "heading": "Приложения с картами, которые работают без интернета: выбор ZOOM. Cтатьи, тесты, обзоры",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -28114,8 +28114,8 @@
       "математика",
       "разработка кода"
     ],
-    "heading": "Самые успешные нейросети работают в программировании и математике. Их создатель объяснил, почему так - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 10363,
@@ -28361,8 +28361,8 @@
     "name": [
       "Windows11"
     ],
-    "heading": "Microsoft починила мертвую древнюю технологию в Windows, которую сама и убила. Она опоздала с этим на десятилетия, мир давно ушел вперед - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 10428,
@@ -34692,8 +34692,8 @@
       "искусственный интеллект, Россия",
       "бизнес софт предприятия"
     ],
-    "heading": "Сокращение ИТ-бюджетов становится стимулом для цифровой трансформации - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 10979,
@@ -36878,7 +36878,7 @@
       "SAP"
     ],
     "heading": "",
-    "summary": "Не удалось извлечь текст для саммаризации"
+    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
     "id": 11210,
@@ -44906,7 +44906,7 @@
     "text": "https://brm.institute/information-into-action-data-storytelling/?utm_source=MagnetMail&utm_medium=email&utm_term=oleg%2Ebondar8%40gmail%2Ecom&utm_content=BRMNews%205%2F20%2F2026&utm_campaign=BRMNews%3A%20Where%20BRM%20Professionals%20and%20Leaders%20Get%20The%20News%20%7C%20May%20Edition",
     "tags": [],
     "name": [],
-    "heading": "From Data to Decisions: Storytelling, BRM and Turning Information into Action - BRM Institute",
+    "heading": "",
     "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
@@ -50590,8 +50590,8 @@
       "Google",
       "цифровая юриспруденция"
     ],
-    "heading": "Бельгия по требованию России арестовала имущество Google на 115 миллионов евро - CNews",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 12316,
@@ -140628,6 +140628,40 @@
       "Review"
     ],
     "heading": "Атлантический океан теряет свой «тепловой конвейер»",
+    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+  },
+  {
+    "id": 20042,
+    "chat_id": -1001220337955,
+    "date": "2026-12-13T19:51:50+00:00",
+    "type": "channel_post",
+    "text": "#AIRU #AIPlatform #AIagent #ProdEcoSystem #CodeDevelopment                                                                            «Диасофт» представила ИИ-версию экосистемы AI-Driven Digital Q с полным циклом разработки от бизнес-требования до выпуска программного продукта. Она объединяет три контура: Discovery Loop; Intent Loop; Implementation Loop. Технологическую основу составляют компоненты Digital Q.Archer, Digital Q.Palette и Digital Q.BPM, а Digital Q.Agents управляет мультиагентными процессами. Агенты работают в изолированных контейнерах; можно менять модель или агента без миграции данных.",
+    "tags": [
+      "AIRU",
+      "AIPlatform",
+      "AIagent",
+      "ProdEcoSystem",
+      "CodeDevelopment"
+    ],
+    "name": [
+      "искусственный интеллект, Россия",
+      "AIPlatform",
+      "ИИ агенты",
+      "ProdEcoSystem",
+      "разработка кода"
+    ],
+    "heading": "#AIRU #AIPlatform #AIagent #ProdEcoSystem #CodeDevelopment                                                                            «Диасофт» представила ИИ-версию экосистемы AI-Driven Digital Q с полным циклом разработки от бизнес-требования до выпуска программного продукта.",
+    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+  },
+  {
+    "id": 20043,
+    "chat_id": -1001220337955,
+    "date": "2026-12-13T19:51:50+00:00",
+    "type": "channel_post",
+    "text": "«Диасофт» показала ИИ-версию экосистемы для команд разработки.\n\n▶️ Компания «Диасофт» представила на закрытом онлайн-показе новую ИИ-версию экосистемы для команд разработки AI-Driven Digital Q. В ее основе — трёхконтурная модель ИИ-разработки, которая объединяет сбор требований, проектирование, генерацию и проверку кода, тестирование и выпуск в единый производственный конвейер.\n\nГендиректор «Диасофт» Александр Глазков считает, что сегодня недостаточно просто дать разработчику ИИ-инструменты. Чтобы получить заметный эффект для бизнеса, нужно перестроить весь процесс создания программного обеспечения. Как выглядит трёхконтурная модель:\n\n🔴 Контур обнаружения (Discovery Loop). Агенты собирают требования из документов, протоколов встреч и интервью, а затем формируют сценарии использования.\n\n🔴 Контур замысла (Intent Loop). Формируется продуктовый замысел, при необходимости проектируется архитектура, задача раскладывается по сервисам и сразу получает тест-кейсы.\n\n🔴 Контур исполнения (Implementation Loop). Для каждого сервиса параллельно работают свои экземпляры агентов: от спецификации изменения до генерации кода, проверки и выпуска.\n\nКак рассказал директор по производству «Диасофт» Юрий Дручинин, главный актив теперь не код, а спецификация. Код можно перегенерировать за минуты, если спецификация точна, поэтому работу с требованиями вынесли в отдельный контур и поставили автоматическую проверку на каждом переходе.\n\n🔼 Человек больше не пишет каждую строку, а отвечает за замысел и принимает результат. Он утверждает замысел, проверяет архитектуру и принимает решение в контрольных точках разработки.\n\n🦾 AI для бизнеса в Telegram | в MAX",
+    "tags": [],
+    "name": [],
+    "heading": "«Диасофт» показала ИИ-версию экосистемы для команд разработки.",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   }
 ]
