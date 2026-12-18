@@ -1168,7 +1168,7 @@
       "SocialMedia"
     ],
     "heading": "@VseWeda",
-    "summary": "Не удалось извлечь текст для саммаризации"
+    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
     "id": 8125,
@@ -9699,8 +9699,8 @@
       "геоинформационная система",
       "аналитика"
     ],
-    "heading": "",
-    "summary": "Не удалось извлечь текст для саммаризации"
+    "heading": "Цифровизация в агропромышленном комплексе России",
+    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
     "id": 8833,
@@ -14792,8 +14792,8 @@
       "цифровое государство",
       "цифровое общество"
     ],
-    "heading": "",
-    "summary": "Не удалось извлечь текст для саммаризации"
+    "heading": "Солидарный постkapitalizm (Гречишников С. Е.) » Солидарно.ру",
+    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
     "id": 9235,
@@ -36878,7 +36878,7 @@
       "SAP"
     ],
     "heading": "",
-    "summary": "Не удалось извлечь текст для саммаризации"
+    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
     "id": 11210,
