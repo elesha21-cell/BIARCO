@@ -36878,7 +36878,7 @@
       "SAP"
     ],
     "heading": "",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 11210,
@@ -128052,7 +128052,7 @@
       "Threat"
     ],
     "heading": "SAP и Oracle: тридцать лет брака, судебный процесс и технологический развод",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Ошибка при генерации саммари: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "id": 18783,
