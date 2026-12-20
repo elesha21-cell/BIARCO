@@ -7584,7 +7584,7 @@
       "математика"
     ],
     "heading": "Интереснейшая новость для тех, кто интересуется историей математики.",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Ошибка при генерации саммари: HTTPSConnectionPool(host='llm.api.cloud.yandex.net', port=443): Read timed out. (read timeout=30)"
   },
   {
     "id": 8663,
@@ -8301,7 +8301,7 @@
       "цифровая экономика",
       "ИТ инфраструктура"
     ],
-    "heading": "Интернет-омбудсмен Мариничев оценил эффект от запуска комиссии по развитию ИИ | Эксперт",
+    "heading": "",
     "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
@@ -75755,8 +75755,8 @@
       "бизнес-экосистемы",
       "ProjectFractalEnterpr"
     ],
-    "heading": "Кооперация вместо конкуренции: где искать новые точки роста экономики | Инструменты на РБК Бизнес-среда Санкт-Петербург и область",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "heading": "",
+    "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
     "id": 14436,
@@ -81615,7 +81615,7 @@
       "Science"
     ],
     "heading": "Израильско-американская исследовательская группа разработала сверхбыструю технологию, которая может управлять лучом света менее чем за триллионную долю секунды.",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Ошибка при генерации саммари: HTTPSConnectionPool(host='llm.api.cloud.yandex.net', port=443): Read timed out. (read timeout=30)"
   },
   {
     "id": 14916,
@@ -110904,7 +110904,7 @@
       "Standard",
       "управление услугами информационных технологий"
     ],
-    "heading": "",
+    "heading": "LinkedIn Login, Sign in | LinkedIn",
     "summary": "Не удалось извлечь текст для саммаризации"
   },
   {
@@ -117287,7 +117287,7 @@
     ],
     "text": "Программист в одиночку бросил вызов закрытому контуру. Он вносит в реестр ПО долговременную память для ИИ-агентов, которые будут работать без интернета\n\nРоссийский программист Михаил Сингатуллин, имеющий за плечами 22 года опыта в системной интеграции, проектировании сетей связи и серверной...\nподробнее на CNews",
     "heading": "Программист в одиночку бросил вызов закрытому контуру.",
-    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
+    "summary": "Ошибка при генерации саммари: HTTPSConnectionPool(host='llm.api.cloud.yandex.net', port=443): Read timed out. (read timeout=30)"
   },
   {
     "id": 17942,
@@ -128052,7 +128052,7 @@
       "Threat"
     ],
     "heading": "SAP и Oracle: тридцать лет брака, судебный процесс и технологический развод",
-    "summary": "Ошибка при генерации саммари: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    "summary": "Ошибка при генерации саммари: 401 Client Error: Unauthorized for url: https://llm.api.cloud.yandex.net/foundationModels/v1/completion"
   },
   {
     "id": 18783,
